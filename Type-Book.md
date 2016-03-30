@@ -1,18 +1,14 @@
 used packages, tools, fonts for Type Book
 
-# Sebul Keyboard
- - facebook community https://www.facebook.com/Sebul-Keyboard-1726354244265754/
- - on the app store http://itunes.apple.com/en/app/id428835384?mt=8
- - screenshots https://github.com/factorcat/snapshot/tree/master/apps/SebulKeyboard/2.2
+# Type Book
+ - facebook community https://www.facebook.com/Type-Book-779999892132383/
+ - on the app store https://itunes.apple.com/us/app/type-book/id1089515251?mt=8
+ - screenshots
 
 
 # github projects
-* HangulSwift https://github.com/wookay/HangulSwift
-- Tasty Imitation Keyboard https://github.com/archagon/tasty-imitation-keyboard
-- iOS-Swift-Key-Smash https://github.com/mattorb/iOS-Swift-Key-Smash
 - SwiftAutoLayout https://github.com/indragiek/SwiftAutoLayout
 - SwiftyStoreKit https://github.com/bizz84/SwiftyStoreKit
-- Gifu https://github.com/kaishin/Gifu
 - BDKCollectionIndexView https://github.com/kreeger/BDKCollectionIndexView
 - Google-Mobile-Ads-SDK https://developers.google.com/admob/ios/download
 - swift-package-manager https://github.com/apple/swift-package-manager
@@ -27,7 +23,6 @@ used packages, tools, fonts for Type Book
   - plugins
     - AEIconizer https://github.com/tadija/AEIconizer
 
-* FontForge Version 20150501 https://fontforge.github.io/
 * iTerm2 Build 2.9.20150830 https://iterm2.com/
 
 * command line tools
@@ -38,11 +33,6 @@ used packages, tools, fonts for Type Book
   - Oh My Zsh https://github.com/robbyrussell/oh-my-zsh
 
 
-# fonts
-- Adobe Source Han Sans https://github.com/adobe-fonts/source-han-sans/releases/
-- NanumMyeongjo-YetHangul http://hangeul.naver.com/2014/archaicword
-
-
 # references
-- List of hangul jamo https://en.wikipedia.org/wiki/List_of_hangul_jamo
-- 3-2015 옛한글(확정안) http://cafe.daum.net/3bulsik/JMKX/36
+- About Apple Advanced Typography Fonts https://developer.apple.com/fonts/TrueType-Reference-Manual/RM06/Chap6AATIntro.html
+- Apple Advanced Typography https://en.wikipedia.org/wiki/Apple_Advanced_Typography
