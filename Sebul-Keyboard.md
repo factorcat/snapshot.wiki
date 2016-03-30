@@ -28,10 +28,14 @@ used packages, tools, fonts for Sebul Keyboard
     - AEIconizer https://github.com/tadija/AEIconizer
 
 * FontForge Version 20150501 https://fontforge.github.io/
+* iTerm2 Build 2.9.20150830 https://iterm2.com/
 
-* fastlane
-  - snapshot https://github.com/fastlane/fastlane/tree/master/snapshot
-  - pilot https://github.com/fastlane/fastlane/tree/master/pilot
+* command line tools
+  - fastlane
+    - snapshot https://github.com/fastlane/fastlane/tree/master/snapshot
+    - pilot https://github.com/fastlane/fastlane/tree/master/pilot
+  - CocoaPods https://cocoapods.org
+  - Oh My Zsh https://github.com/robbyrussell/oh-my-zsh
 
 
 # fonts
