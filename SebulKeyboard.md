@@ -1,7 +1,9 @@
 used packages, tools, fonts for Sebul Keyboard
 
- - https://www.facebook.com/Sebul-Keyboard-1726354244265754/
- - http://itunes.apple.com/en/app/id428835384?mt=8
+# Sebul Keyboard
+ - facebook community https://www.facebook.com/Sebul-Keyboard-1726354244265754/
+ - appstore http://itunes.apple.com/en/app/id428835384?mt=8
+ - screenshots https://github.com/factorcat/snapshot/tree/master/apps/SebulKeyboard/2.2
 
 
 # github projects
