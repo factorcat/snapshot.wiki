@@ -1,4 +1,10 @@
-# git projects
+used packages, tools, fonts for Sebul Keyboard
+
+ - https://www.facebook.com/Sebul-Keyboard-1726354244265754/
+ - http://itunes.apple.com/en/app/id428835384?mt=8
+
+
+# github projects
 * HangulSwift https://github.com/wookay/HangulSwift
 - Tasty Imitation Keyboard https://github.com/archagon/tasty-imitation-keyboard
 - iOS-Swift-Key-Smash https://github.com/mattorb/iOS-Swift-Key-Smash
