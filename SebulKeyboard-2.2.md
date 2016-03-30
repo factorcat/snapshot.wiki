@@ -1,0 +1,24 @@
+# git projects
+- HangulSwift https://github.com/wookay/HangulSwift
+- Tasty Imitation Keyboard https://github.com/archagon/tasty-imitation-keyboard
+- SwiftAutoLayout https://github.com/indragiek/SwiftAutoLayout
+- SwiftyStoreKit https://github.com/bizz84/SwiftyStoreKit
+- Gifu https://github.com/kaishin/Gifu
+- BDKCollectionIndexView https://github.com/kreeger/BDKCollectionIndexView
+- Google-Mobile-Ads-SDK https://developers.google.com/admob/ios/download
+
+
+# tools
+* Xcode Version 7.3 (7D175)
+  - plugins 
+    - KZLinkedConsole https://github.com/krzysztofzablocki/KZLinkedConsole
+
+* Sketch Version 3.6.1 (26313)
+  - plugins
+    - AEIconizer https://github.com/tadija/AEIconizer
+
+* FontForge Version 20150501 https://fontforge.github.io/
+
+
+# fonts
+- Adobe Source Han Sans https://github.com/adobe-fonts/source-han-sans/releases/
