@@ -24,3 +24,4 @@
 
 # fonts
 - Adobe Source Han Sans https://github.com/adobe-fonts/source-han-sans/releases/
+- NanumMyeongjo-YetHangul http://hangeul.naver.com/2014/archaicword
