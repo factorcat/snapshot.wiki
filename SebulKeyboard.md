@@ -16,7 +16,7 @@ used packages, tools, fonts for Sebul Keyboard
 - BDKCollectionIndexView https://github.com/kreeger/BDKCollectionIndexView
 - Google-Mobile-Ads-SDK https://developers.google.com/admob/ios/download
 - swift-package-manager https://github.com/apple/swift-package-manager
-- snapshot https://github.com/fastlane/snapshot
+
 
 # tools
 * Xcode Version 7.3 (7D175)
@@ -28,6 +28,10 @@ used packages, tools, fonts for Sebul Keyboard
     - AEIconizer https://github.com/tadija/AEIconizer
 
 * FontForge Version 20150501 https://fontforge.github.io/
+
+* fastlane
+  - snapshot https://github.com/fastlane/fastlane/tree/master/snapshot
+  - pilot https://github.com/fastlane/fastlane/tree/master/pilot
 
 
 # fonts
