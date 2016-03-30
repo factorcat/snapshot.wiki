@@ -1,11 +1,13 @@
 # git projects
-- HangulSwift https://github.com/wookay/HangulSwift
+* HangulSwift https://github.com/wookay/HangulSwift
 - Tasty Imitation Keyboard https://github.com/archagon/tasty-imitation-keyboard
+- iOS-Swift-Key-Smash https://github.com/mattorb/iOS-Swift-Key-Smash
 - SwiftAutoLayout https://github.com/indragiek/SwiftAutoLayout
 - SwiftyStoreKit https://github.com/bizz84/SwiftyStoreKit
 - Gifu https://github.com/kaishin/Gifu
 - BDKCollectionIndexView https://github.com/kreeger/BDKCollectionIndexView
 - Google-Mobile-Ads-SDK https://developers.google.com/admob/ios/download
+- swift-package-manager https://github.com/apple/swift-package-manager
 
 
 # tools
