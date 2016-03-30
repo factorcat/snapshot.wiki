@@ -8,7 +8,7 @@
 - BDKCollectionIndexView https://github.com/kreeger/BDKCollectionIndexView
 - Google-Mobile-Ads-SDK https://developers.google.com/admob/ios/download
 - swift-package-manager https://github.com/apple/swift-package-manager
-
+- snapshot https://github.com/fastlane/snapshot
 
 # tools
 * Xcode Version 7.3 (7D175)
