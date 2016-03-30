@@ -31,3 +31,8 @@ used packages, tools, fonts for Sebul Keyboard
 # fonts
 - Adobe Source Han Sans https://github.com/adobe-fonts/source-han-sans/releases/
 - NanumMyeongjo-YetHangul http://hangeul.naver.com/2014/archaicword
+
+
+# references
+- List of hangul jamo https://en.wikipedia.org/wiki/List_of_hangul_jamo
+- [[제안]] 3-2015 옛한글(확정안) http://cafe.daum.net/3bulsik/JMKX/36
