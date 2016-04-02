@@ -19,17 +19,17 @@ used packages, tools, fonts for Sebul Keyboard
 
 
 # tools
-* Xcode Version 7.3 (7D175)
+* Xcode - Version 7.3 (7D175)
   - plugins 
     - KZLinkedConsole https://github.com/krzysztofzablocki/KZLinkedConsole
 
-* Sketch Version 3.6.1 (26313)
+* Sketch - Version 3.6.1 (26313)
   - plugins
     - AEIconizer https://github.com/tadija/AEIconizer
 
-* Slack Version 2.0.1 (3305)
-* FontForge Version 20150501 https://fontforge.github.io/
-* iTerm2 Build 2.9.20160313 https://iterm2.com/
+* Slack - Version 2.0.1 (3305)
+* FontForge - Version 20150501 https://fontforge.github.io/
+* iTerm2 - Build 2.9.20160313 https://iterm2.com/
 
 * command line tools
   - fastlane
