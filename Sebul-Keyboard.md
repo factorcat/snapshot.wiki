@@ -27,8 +27,8 @@
   - plugins
     - AEIconizer https://github.com/tadija/AEIconizer
 
-* Slack - Version 2.0.1 (3305)
 * FontForge - Version 20150501 https://fontforge.github.io/
+* Slack - Version 2.0.1 (3305)
 * iTerm2 - Build 2.9.20160313 https://iterm2.com/
 
 * command line tools
