@@ -27,6 +27,7 @@ used packages, tools, fonts for Sebul Keyboard
   - plugins
     - AEIconizer https://github.com/tadija/AEIconizer
 
+* Slack Version 2.0.1 (3305)
 * FontForge Version 20150501 https://fontforge.github.io/
 * iTerm2 Build 2.9.20150830 https://iterm2.com/
 
