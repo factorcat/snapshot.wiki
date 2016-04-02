@@ -23,6 +23,7 @@ used packages, tools for Type Book
   - plugins
     - AEIconizer https://github.com/tadija/AEIconizer
 
+* Slack Version 2.0.1 (3305)
 * iTerm2 Build 2.9.20150830 https://iterm2.com/
 
 * command line tools
